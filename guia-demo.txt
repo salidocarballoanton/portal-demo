@@ -1,0 +1,4 @@
+GUÍA DE USO — DEMO NO OFICIAL
+
+Navega por el menú para consultar horario, notas, faltas, avisos y tutorías.
+Todos los datos y acciones son simulados.
